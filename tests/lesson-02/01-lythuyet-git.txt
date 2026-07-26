@@ -1,0 +1,8 @@
+1. git init: để khởi tạo thư mục thành 1 repo local, khi đó sẽ tạo ra 3 vùng nhớ: working directory, staging, repository.
+mặc định các files sẽ ở vùng working directory.
+
+2. git add <file name>: thêm file vào vùng staging
+
+3. git add . : thêm tất cả các file từ working directory vào vùng staging
+
+4. git commit -m "message": add các file từ staging sang repository theo các phiên bản 
